@@ -1,0 +1,15 @@
+.user-msg {
+    background: #DCF8C6;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 5px 0;
+    text-align: right;
+}
+
+.bot-msg {
+    background: #E8E8E8;
+    padding: 10px;
+    border-radius: 10px;
+    margin: 5px 0;
+    text-align: left;
+}
